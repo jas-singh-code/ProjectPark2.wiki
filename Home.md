@@ -6,11 +6,11 @@ Project Park is a 3-d open world game where users can stroll though a park popul
 
 To enter the Projects area however, users must solve a memory game puzzle. Ater solving the puzzle the user will be awarded props to play with to makw thier stroll through the park more enjoyable and interactive.
 
-[Background and Overview](https://github.com/jas-singh-code/ProjectPark2/wiki/Background-and-Overview) 
-[Functionality and MVPs](https://github.com/jas-singh-code/ProjectPark2/wiki/Functionality-and-MVPs)
-[Architecture and Technology](https://github.com/jas-singh-code/ProjectPark2/wiki/Architecture-and-Technology)
-[Wireframe](https://wireframe.cc/pro/pp/f694d0636428749)
-[Implementation Timeline](https://github.com/jas-singh-code/ProjectPark/wiki/Implementation-Timeline)
+1. [Background and Overview](https://github.com/jas-singh-code/ProjectPark2/wiki/Background-and-Overview) 
+2. [Functionality and MVPs](https://github.com/jas-singh-code/ProjectPark2/wiki/Functionality-and-MVPs)
+3. [Architecture and Technology](https://github.com/jas-singh-code/ProjectPark2/wiki/Architecture-and-Technology)
+4. [Wireframe](https://wireframe.cc/pro/pp/f694d0636428749)
+5. [Implementation Timeline](https://github.com/jas-singh-code/ProjectPark/wiki/Implementation-Timeline)
 
 
 
